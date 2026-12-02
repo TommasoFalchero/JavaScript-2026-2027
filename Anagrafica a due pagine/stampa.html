@@ -1,1 +1,27 @@
 
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Stampa Anagrafica</title>
+</head>
+<body>
+
+    <h2>Elenco Anagrafica</h2>
+    
+    <div id="output"></div>
+    
+    <br>
+    <a href="index.html">Torna indietro</a>
+
+    <script>
+        const r = JSON.parse(localStorage.getItem("anagrafica"));
+        let contenitore = document.getElementById("output");
+
+        for (let i = 0; i < r.length; i++) {
+            contenitore.innerHTML += "<p>" + r[i][0] + " " + r[i][1] + "</p>";
+        }
+    </script>
+
+</body>
+</html>
